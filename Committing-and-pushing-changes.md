@@ -6,4 +6,4 @@ When committing changes, one should push one series of relevant changes in stack
 
 ## Commit formats
 
-Use Gitmoji. However, if you are able to, please use Emoji Characters rather than Emoji Tokens, because these display well on all clients.
+Use Gitmoji. However, if you are able to, please use Emoji Characters rather than Emoji Tokens, because Emoji Characters display well on all clients, compared to tokens (which only works on certain source management software and some clients).
