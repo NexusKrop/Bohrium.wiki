@@ -1,0 +1,1 @@
+When commiting changes, one should push one series of relevant changes in stacks (i.e. multiple at a time), because CodeQL takes several minutes to finish an analysis, and pushing changes rapidly may end up causing dozens of runs stacked.
